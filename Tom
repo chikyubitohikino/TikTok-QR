@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LINE 友だち追加</title>
+</head>
+<body style="display: flex; align-items: center; justify-content: center; height: 100vh; margin:0;">
+  <div style="text-align: center;">
+    <p>下の QR を LINE で読み取ってね</p>
+    <img src="qr.png" alt="LINE 友だち追加 QR" style="max-width: 90%; height: auto;" />
+  </div>
+</body>
+</html>
